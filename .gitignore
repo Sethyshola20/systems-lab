@@ -1,0 +1,33 @@
+# OS / editors
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Build outputs
+target/
+build/
+cmake-build-*/
+node_modules/
+dist/
+__pycache__/
+.venv/
+*.o
+*.a
+*.so
+*.dylib
+
+# Local study material (private, not published)
+**/pdfs/
+*.pdf
+**/docs/LEARNHARNESS.md
+**/docs/READING.md
+**/docs/LEARNING*.md
+**/docs/GOAL.md
+**/LEARNING_PLAN.md
+**/docs/prototype-notes.md
+**/benchmark.md
+
+# Nested project repositories (published separately)
+/hft-lab/
+/inference-lab/
